@@ -1,0 +1,10 @@
+{
+    "presupuesto": 0,
+    "categorias": [
+        "Comida",
+        "Vivienda",
+        "Transporte",
+        "Diversion",
+        "Varios"
+    ]
+}
